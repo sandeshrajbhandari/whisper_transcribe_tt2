@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "total_tests": 9,
+    "passed": 9,
+    "failed": 0,
+    "success_rate": 100.0,
+    "total_duration": 22.551299810409546,
+    "timestamp": 1760355907.7701576
+  },
+  "detailed_results": [
+    {
+      "test": "Model Loading",
+      "success": true,
+      "message": "Model found at whisper_models/base",
+      "duration": 0.0,
+      "timestamp": 1760355885.2129421
+    },
+    {
+      "test": "API Health Check",
+      "success": true,
+      "message": "Status: 200, Response: {'status': 'healthy', 'model_loaded': True}",
+      "duration": 0.1752462387084961,
+      "timestamp": 1760355885.3881884
+    },
+    {
+      "test": "API Root Endpoint",
+      "success": true,
+      "message": "Status: 200",
+      "duration": 0.010305166244506836,
+      "timestamp": 1760355885.3984935
+    },
+    {
+      "test": "File Upload Validation",
+      "success": true,
+      "message": "Status: 400, Expected 400 for invalid file type",
+      "duration": 0.08770942687988281,
+      "timestamp": 1760355885.486203
+    },
+    {
+      "test": "Core Transcription Functions",
+      "success": true,
+      "message": "Core functions imported successfully, model directory exists",
+      "duration": 0.0,
+      "timestamp": 1760355885.4870431
+    },
+    {
+      "test": "Error Handling",
+      "success": true,
+      "message": "Empty file: 400, Large batch handled correctly",
+      "duration": 0.051850318908691406,
+      "timestamp": 1760355885.5388935
+    },
+    {
+      "test": "Transcription API (Sentence)",
+      "success": true,
+      "message": "Status: 200, Has required fields: True",
+      "duration": 7.4011993408203125,
+      "timestamp": 1760355892.9410925
+    },
+    {
+      "test": "Transcription API (Word)",
+      "success": true,
+      "message": "Status: 200, Has required fields: True",
+      "duration": 4.210855484008789,
+      "timestamp": 1760355897.1529472
+    },
+    {
+      "test": "Batch Transcription API",
+      "success": true,
+      "message": "Status: 200, Processed 2 files",
+      "duration": 10.614133834838867,
+      "timestamp": 1760355907.7680788
+    }
+  ]
+}

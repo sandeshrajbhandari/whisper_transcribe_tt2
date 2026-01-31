@@ -1,0 +1,487 @@
+[
+  {
+    "word": " I",
+    "start": 0.0,
+    "end": 0.36
+  },
+  {
+    "word": " made",
+    "start": 0.36,
+    "end": 0.54
+  },
+  {
+    "word": " a",
+    "start": 0.54,
+    "end": 0.68
+  },
+  {
+    "word": " coding",
+    "start": 0.68,
+    "end": 0.88
+  },
+  {
+    "word": " agent",
+    "start": 0.88,
+    "end": 1.18
+  },
+  {
+    "word": " using",
+    "start": 1.18,
+    "end": 1.56
+  },
+  {
+    "word": " Python",
+    "start": 1.56,
+    "end": 1.94
+  },
+  {
+    "word": " and",
+    "start": 1.94,
+    "end": 2.16
+  },
+  {
+    "word": " Olama",
+    "start": 2.16,
+    "end": 2.58
+  },
+  {
+    "word": " that",
+    "start": 2.58,
+    "end": 3.2
+  },
+  {
+    "word": " runs",
+    "start": 3.2,
+    "end": 3.44
+  },
+  {
+    "word": " on",
+    "start": 3.44,
+    "end": 3.68
+  },
+  {
+    "word": " my",
+    "start": 3.68,
+    "end": 3.86
+  },
+  {
+    "word": " 4",
+    "start": 3.86,
+    "end": 4.08
+  },
+  {
+    "word": "-year",
+    "start": 4.08,
+    "end": 4.22
+  },
+  {
+    "word": "-old",
+    "start": 4.22,
+    "end": 4.44
+  },
+  {
+    "word": " MacBook",
+    "start": 4.44,
+    "end": 4.76
+  },
+  {
+    "word": " M1.",
+    "start": 4.76,
+    "end": 5.28
+  },
+  {
+    "word": " This",
+    "start": 6.04,
+    "end": 6.22
+  },
+  {
+    "word": " was",
+    "start": 6.22,
+    "end": 6.34
+  },
+  {
+    "word": " a",
+    "start": 6.34,
+    "end": 6.48
+  },
+  {
+    "word": " great",
+    "start": 6.48,
+    "end": 6.68
+  },
+  {
+    "word": " learning",
+    "start": 6.68,
+    "end": 7.0
+  },
+  {
+    "word": " experience",
+    "start": 7.0,
+    "end": 7.5
+  },
+  {
+    "word": " to",
+    "start": 7.5,
+    "end": 7.76
+  },
+  {
+    "word": " understand",
+    "start": 7.76,
+    "end": 8.2
+  },
+  {
+    "word": " how",
+    "start": 8.2,
+    "end": 8.48
+  },
+  {
+    "word": " more",
+    "start": 8.48,
+    "end": 8.74
+  },
+  {
+    "word": " advanced",
+    "start": 8.74,
+    "end": 9.16
+  },
+  {
+    "word": " coding",
+    "start": 9.16,
+    "end": 9.48
+  },
+  {
+    "word": " agents",
+    "start": 9.48,
+    "end": 9.78
+  },
+  {
+    "word": " like",
+    "start": 9.78,
+    "end": 10.08
+  },
+  {
+    "word": " CloudCodeCode,",
+    "start": 10.08,
+    "end": 11.06
+  },
+  {
+    "word": " Cursor",
+    "start": 11.32,
+    "end": 12.34
+  },
+  {
+    "word": " and",
+    "start": 12.34,
+    "end": 12.52
+  },
+  {
+    "word": " GitHub",
+    "start": 12.52,
+    "end": 12.8
+  },
+  {
+    "word": " Copilot",
+    "start": 12.8,
+    "end": 13.28
+  },
+  {
+    "word": " works",
+    "start": 13.28,
+    "end": 13.6
+  },
+  {
+    "word": " under",
+    "start": 13.6,
+    "end": 13.92
+  },
+  {
+    "word": " the",
+    "start": 13.92,
+    "end": 14.1
+  },
+  {
+    "word": " hood.",
+    "start": 14.1,
+    "end": 14.24
+  },
+  {
+    "word": " It",
+    "start": 14.9,
+    "end": 15.0
+  },
+  {
+    "word": " also",
+    "start": 15.0,
+    "end": 15.32
+  },
+  {
+    "word": " showcases",
+    "start": 15.32,
+    "end": 15.82
+  },
+  {
+    "word": " how",
+    "start": 15.82,
+    "end": 16.06
+  },
+  {
+    "word": " small",
+    "start": 16.06,
+    "end": 16.46
+  },
+  {
+    "word": " and",
+    "start": 16.46,
+    "end": 16.74
+  },
+  {
+    "word": " local",
+    "start": 16.74,
+    "end": 17.06
+  },
+  {
+    "word": " 8B",
+    "start": 17.06,
+    "end": 17.44
+  },
+  {
+    "word": " models",
+    "start": 17.44,
+    "end": 17.7
+  },
+  {
+    "word": " like",
+    "start": 17.7,
+    "end": 18.4
+  },
+  {
+    "word": " when",
+    "start": 18.4,
+    "end": 18.64
+  },
+  {
+    "word": " 8B",
+    "start": 18.64,
+    "end": 19.14
+  },
+  {
+    "word": " that",
+    "start": 19.14,
+    "end": 19.6
+  },
+  {
+    "word": " can",
+    "start": 19.6,
+    "end": 19.8
+  },
+  {
+    "word": " literally",
+    "start": 19.8,
+    "end": 20.06
+  },
+  {
+    "word": " run",
+    "start": 20.06,
+    "end": 20.42
+  },
+  {
+    "word": " on",
+    "start": 20.42,
+    "end": 20.54
+  },
+  {
+    "word": " your",
+    "start": 20.54,
+    "end": 20.7
+  },
+  {
+    "word": " hardware",
+    "start": 20.7,
+    "end": 20.92
+  },
+  {
+    "word": " for",
+    "start": 20.92,
+    "end": 21.24
+  },
+  {
+    "word": " free",
+    "start": 21.24,
+    "end": 21.62
+  },
+  {
+    "word": " perform",
+    "start": 21.62,
+    "end": 22.28
+  },
+  {
+    "word": " under",
+    "start": 22.28,
+    "end": 22.68
+  },
+  {
+    "word": " different",
+    "start": 22.68,
+    "end": 22.94
+  },
+  {
+    "word": " coding",
+    "start": 22.94,
+    "end": 23.32
+  },
+  {
+    "word": " tasks.",
+    "start": 23.32,
+    "end": 23.76
+  },
+  {
+    "word": " This",
+    "start": 24.6,
+    "end": 25.16
+  },
+  {
+    "word": " coding",
+    "start": 25.16,
+    "end": 25.44
+  },
+  {
+    "word": " agent",
+    "start": 25.44,
+    "end": 25.66
+  },
+  {
+    "word": " has",
+    "start": 25.66,
+    "end": 25.92
+  },
+  {
+    "word": " a",
+    "start": 25.92,
+    "end": 26.02
+  },
+  {
+    "word": " very",
+    "start": 26.02,
+    "end": 26.24
+  },
+  {
+    "word": " minimal",
+    "start": 26.24,
+    "end": 26.5
+  },
+  {
+    "word": " set",
+    "start": 26.5,
+    "end": 26.78
+  },
+  {
+    "word": " of",
+    "start": 26.78,
+    "end": 26.96
+  },
+  {
+    "word": " tools.",
+    "start": 26.96,
+    "end": 27.18
+  },
+  {
+    "word": " The",
+    "start": 28.46,
+    "end": 28.7
+  },
+  {
+    "word": " agent",
+    "start": 28.7,
+    "end": 28.98
+  },
+  {
+    "word": " has",
+    "start": 28.98,
+    "end": 29.18
+  },
+  {
+    "word": " access",
+    "start": 29.18,
+    "end": 29.52
+  },
+  {
+    "word": " to",
+    "start": 29.52,
+    "end": 29.78
+  },
+  {
+    "word": " the",
+    "start": 29.78,
+    "end": 29.88
+  },
+  {
+    "word": " following",
+    "start": 29.88,
+    "end": 30.16
+  },
+  {
+    "word": " tools.",
+    "start": 30.16,
+    "end": 30.56
+  },
+  {
+    "word": " The",
+    "start": 31.22,
+    "end": 31.48
+  },
+  {
+    "word": " most",
+    "start": 31.48,
+    "end": 31.72
+  },
+  {
+    "word": " used",
+    "start": 31.72,
+    "end": 32.0
+  },
+  {
+    "word": " tools",
+    "start": 32.0,
+    "end": 32.36
+  },
+  {
+    "word": " are",
+    "start": 32.36,
+    "end": 32.74
+  },
+  {
+    "word": " RedFile,",
+    "start": 32.74,
+    "end": 33.74
+  },
+  {
+    "word": " ListFiles,",
+    "start": 34.18,
+    "end": 34.72
+  },
+  {
+    "word": " EditFile",
+    "start": 35.06,
+    "end": 35.52
+  },
+  {
+    "word": " and",
+    "start": 35.52,
+    "end": 35.8
+  },
+  {
+    "word": " Run",
+    "start": 35.8,
+    "end": 35.96
+  },
+  {
+    "word": " command",
+    "start": 35.96,
+    "end": 36.28
+  },
+  {
+    "word": " tools.",
+    "start": 36.28,
+    "end": 36.7
+  }
+]

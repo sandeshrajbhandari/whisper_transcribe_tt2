@@ -1,0 +1,3 @@
+whisper_models/base
+inputs/*.mp4
+*.mp4
